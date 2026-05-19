@@ -5,7 +5,7 @@ tags: [enemies, ground]
 
 # Goblin
 
-![](../images/goblin.png)
+<img src="../images/goblin.png" width="120" />
 
 ## Overview
 

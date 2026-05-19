@@ -5,7 +5,7 @@ tags: [enemies, ground]
 
 # Gnoll
 
-![](../images/gnoll.png)
+<img src="../images/gnoll.png" width="120" />
 
 ## Overview
 

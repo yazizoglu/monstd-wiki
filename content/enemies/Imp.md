@@ -5,7 +5,7 @@ tags: [enemies, flying]
 
 # Imp
 
-![](../images/imp.png)
+<img src="../images/imp.png" width="120" />
 
 ## Overview
 

@@ -5,7 +5,7 @@ tags: [enemies, ground]
 
 # Frost Plant
 
-![](../images/plant.png)
+<img src="../images/plant.png" width="120" />
 
 ## Overview
 

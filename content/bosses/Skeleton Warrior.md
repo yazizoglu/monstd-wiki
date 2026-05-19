@@ -5,7 +5,7 @@ tags: [bosses, map3, wave15]
 
 # Skeleton Warrior
 
-![](../images/skeleton_warrior.png)
+<img src="../images/skeleton_warrior.png" width="120" />
 
 The Skeleton Warrior is the third boss of the [[Level 3|Frozen Tundra]] — a towering undead soldier clad in decayed armor. It combines heavy physical protection with poison resistance, demanding split damage-type coverage.
 

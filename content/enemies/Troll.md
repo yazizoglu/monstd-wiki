@@ -5,7 +5,7 @@ tags: [enemies, ground]
 
 # Troll
 
-![](../images/troll.png)
+<img src="../images/troll.png" width="120" />
 
 ## Overview
 

@@ -5,7 +5,7 @@ tags: [enemies, ground]
 
 # Orc
 
-![](../images/orc.png)
+<img src="../images/orc.png" width="120" />
 
 ## Overview
 
