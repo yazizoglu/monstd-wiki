@@ -22,7 +22,7 @@ The Demon is the final boss of the [[Level 2|Volcanic Inferno]] — a massive fi
 
 ## Traits
 
-- **Fire Immune** — Immune to Fire damage. Frost deals 50% bonus damage.
+- **Fire Immune** — Immune to Fire damage. Frost deals +85% bonus damage.
 - **Lightning Resist** — Immune to Lightning damage.
 - **Armor Plated (heavy)** — 50% Physical reduction.
 

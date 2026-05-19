@@ -22,7 +22,7 @@ The Frozen Knight is the second boss of the [[Level 3|Frozen Tundra]] — an arm
 
 ## Traits
 
-- **Frost Immune** — Immune to Frost damage. Fire deals 50% bonus damage.
+- **Frost Immune** — Immune to Frost damage. Fire deals +85% bonus damage.
 - **Lightning Resist** — Immune to Lightning damage.
 - **Armor Plated (heavy)** — 50% Physical reduction.
 

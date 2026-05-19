@@ -23,7 +23,7 @@ Trolls are heavy ground units that soak up damage and push steadily through defe
 
 ## Traits
 
-- **Armor Plated** — Physical damage reduced by 35%. Lightning deals 35% bonus damage.
+- **Armor Plated** — Physical damage reduced by 35%. Lightning deals +75% bonus damage.
 
 ---
 

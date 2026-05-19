@@ -23,7 +23,7 @@ Imps are flying demons exclusive to the Volcanic Inferno. They hover above the b
 
 ## Traits
 
-- **Flying** — Can only be targeted by Arrow Tower and Lightning Tower. Takes 30% bonus damage from those towers.
+- **Flying** — Can only be targeted by Arrow Tower and Lightning Tower. Arrow Tower deals +65% bonus Physical damage to flying enemies.
 
 ---
 
@@ -51,7 +51,7 @@ Imps force players to maintain Arrow or Lightning coverage throughout the Volcan
 ## Weaknesses
 
 - Moderate HP — Arrow Tower kills efficiently
-- Lightning Tower preferred for mixed Imp + armored waves (bonus damage to both)
+- Lightning Tower preferred for mixed Imp + armored waves — it can target both, though the +75% armor bonus only applies to armored enemies
 - No elemental resistance
 
 ---
@@ -61,7 +61,7 @@ Imps force players to maintain Arrow or Lightning coverage throughout the Volcan
 | Tower | Reason |
 |---|---|
 | [[Arrow Tower]] | Primary anti-air; long range, targets flying |
-| [[Lightning Tower]] | Chains between flying Imps in groups; bonus damage |
+| [[Lightning Tower]] | Can target flying; chains between Imps in groups |
 
 ---
 

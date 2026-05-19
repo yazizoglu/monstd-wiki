@@ -79,10 +79,11 @@ Understanding resistances is the core skill that separates good players from gre
 
 | Damage Type | Tower | Bonus vs | Reduced vs |
 |---|---|---|---|
-| Physical | [[Arrow Tower]], [[Fire Tower]] | Flying (+30%) | Armored (−35%) |
-| Frost | [[Frost Tower]] | Fire-immune (+50%) | Frost-immune (−75%) |
-| Lightning | [[Lightning Tower]] | Armored (+35%) | Lightning-resist (−70%) |
-| Poison | [[Poison Tower]] | Regenerating (+50%) | Poison-resist (−75%) |
+| Physical | [[Arrow Tower]] | Flying (+65%) | Armored (−35%) |
+| Fire | [[Fire Tower]] | Frost-immune (+85%) | Fire-immune (−75%) |
+| Frost | [[Frost Tower]] | Fire-immune (+85%) | Frost-immune (−75%) |
+| Lightning | [[Lightning Tower]] | Armored (+75%) | Lightning-resist (−70%) |
+| Poison | [[Poison Tower]] | Regenerating (+100%) | Poison-resist (−75%) |
 
 > See [[Damage Types Guide]] for the full resistance system, or [[elements/index|Elements]] for per-element detail.
 

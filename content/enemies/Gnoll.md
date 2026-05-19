@@ -23,7 +23,7 @@ Gnolls are armored wolf-men that move nearly as fast as [[Goblin|Goblins]] while
 
 ## Traits
 
-- **Regenerating** — Heals 2% of max HP per second. Poison damage deals 50% bonus damage against regenerating enemies.
+- **Regenerating** — Heals 2% of max HP per second. Poison damage deals +100% bonus damage against regenerating enemies.
 
 ---
 
@@ -44,7 +44,7 @@ Gnolls combine speed and regeneration to punish slow single-target builds. Tower
 
 ## Weaknesses
 
-- Poison Tower hard-counters regeneration with 50% bonus damage
+- Poison Tower hard-counters regeneration with +100% bonus damage
 - Light armor — not resistant to elemental damage
 - High speed makes Frost Tower slow very impactful
 
@@ -54,7 +54,7 @@ Gnolls combine speed and regeneration to punish slow single-target builds. Tower
 
 | Tower | Reason |
 |---|---|
-| [[Poison Tower]] | 50% bonus damage against regenerating enemies; DoT prevents out-healed hits |
+| [[Poison Tower]] | +100% bonus damage against regenerating enemies; DoT prevents out-healed hits |
 | [[Frost Tower]] | Slows Gnolls enough for other towers to focus |
 | [[Arrow Tower]] | High fire rate keeps regeneration from outpacing damage |
 

@@ -21,11 +21,11 @@ Every tower deals one damage type. Every enemy may have one or more resistances.
 
 | Your Tower | Element | Bonus vs | Penalty vs |
 |---|---|---|---|
-| [[Arrow Tower]] | [[Physical]] | Flying (+30%) | Armored (−35%) |
-| [[Fire Tower]] | [[Fire]] | Ice-resistant (+50%) | Fire-immune (−75%) |
-| [[Frost Tower]] | [[Frost]] | Fire-immune (+50%) | Frost-immune (−75%) |
-| [[Lightning Tower]] | [[Lightning]] | Armored (+35%) | Lightning-resist (−70%) |
-| [[Poison Tower]] | [[Poison]] | Regenerating (+50%) | Poison-resist (−75%) |
+| [[Arrow Tower]] | [[Physical]] | Flying (+65%) | Armored (−35%) |
+| [[Fire Tower]] | [[Fire]] | Frost-immune (+85%) | Fire-immune (−75%) |
+| [[Frost Tower]] | [[Frost]] | Fire-immune (+85%) | Frost-immune (−75%) |
+| [[Lightning Tower]] | [[Lightning]] | Armored (+75%) | Lightning-resist (−70%) |
+| [[Poison Tower]] | [[Poison]] | Regenerating (+100%) | Poison-resist (−75%) |
 
 ---
 
@@ -36,10 +36,10 @@ Every tower deals one damage type. Every enemy may have one or more resistances.
 | Enemy | Resistances | Weaknesses |
 |---|---|---|
 | [[Goblin]] | None | None |
-| [[Troll]] | Armored (Physical −35%) | Lightning +35% |
-| [[Orc]] | Armored (Physical −35%) | Lightning +35% |
-| [[Imp]] | Flying | Physical +30% from Arrow/Lightning |
-| [[Gnoll]] | Regenerating | Poison +50% |
+| [[Troll]] | Armored (Physical −35%) | Lightning +75% |
+| [[Orc]] | Armored (Physical −35%) | Lightning +75% |
+| [[Imp]] | Flying | Physical +65% (Arrow Tower only) |
+| [[Gnoll]] | Regenerating | Poison +100% |
 | [[Plant\|Frost Plant]] | Poison (−75%) | Lightning, Fire |
 
 ### Map 1 Bosses (Cursed Wilds)
@@ -78,10 +78,10 @@ Every tower deals one damage type. Every enemy may have one or more resistances.
 
 Before each wave, inspect incoming enemies:
 
-- **See armored enemies?** → You need [[Lightning Tower]] — it deals 35% bonus damage through armor
+- **See armored enemies?** → You need [[Lightning Tower]] — it deals 75% bonus damage through armor
 - **See frost-immune enemies?** → [[Frost Tower]] damage is completely negated — use Fire upgrades
 - **See flying enemies?** → Only [[Arrow Tower]] and [[Lightning Tower]] can target them
-- **See regenerating enemies?** → [[Poison Tower]] DoT deals 50% bonus and outpaces healing
+- **See regenerating enemies?** → [[Poison Tower]] DoT deals 100% bonus and outpaces healing
 - **See poison-resistant?** → Avoid [[Poison Tower]] as primary — switch to Lightning or Frost
 
 ---

@@ -22,7 +22,7 @@ The Lich is the penultimate boss of the [[Level 3|Frozen Tundra]] — an undying
 
 ## Traits
 
-- **Frost Immune** — Immune to Frost damage. Fire deals 50% bonus damage.
+- **Frost Immune** — Immune to Frost damage. Fire deals +85% bonus damage.
 
 ---
 

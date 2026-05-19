@@ -22,7 +22,7 @@ The Frostmourne Demon is the final boss of the [[Level 3|Frozen Tundra]] and the
 
 ## Traits
 
-- **Frost Immune** — Immune to Frost damage. Fire deals 50% bonus damage.
+- **Frost Immune** — Immune to Frost damage. Fire deals +85% bonus damage.
 - **Lightning Resist** — Immune to Lightning damage.
 - **Armor Plated (heavy)** — 52% Physical reduction. Arrow Tower fire rate becomes the only physical contribution.
 

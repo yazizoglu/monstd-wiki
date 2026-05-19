@@ -22,7 +22,7 @@ The Twin Dragon is the final boss of the [[Level 1|Cursed Wilds]] — a two-head
 
 ## Traits
 
-- **Fire Immune** — Immune to Fire damage. Frost deals 50% bonus damage.
+- **Fire Immune** — Immune to Fire damage. Frost deals +85% bonus damage.
 - **Armor Plated (heavy)** — 55% physical reduction. Lightning deals bonus damage.
 
 ---

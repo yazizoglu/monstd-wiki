@@ -22,18 +22,18 @@ The Vampire appears as the wave 15 boss on both the [[Level 2|Volcanic Inferno]]
 
 ## Traits
 
-- **Regenerating** — Heals 2% of max HP per second. Poison deals 50% bonus damage.
-- **Frost Immune** — Immune to Frost damage. Fire deals 50% bonus damage.
+- **Regenerating** — Heals 2% of max HP per second. Poison deals +100% bonus damage.
+- **Frost Immune** — Immune to Frost damage. Fire deals +85% bonus damage.
 
 ---
 
 ## Strategy
 
-The Vampire's regeneration means sustained low-DPS fire lets it heal faster than it takes damage. Poison Tower is the mandatory counter — it deals 50% bonus damage to regenerating enemies and bypasses regeneration with DoT. Frost Tower is completely useless (immune). Fire damage from upgrades deals bonus damage.
+The Vampire's regeneration means sustained low-DPS fire lets it heal faster than it takes damage. Poison Tower is the mandatory counter — it deals +100% bonus damage to regenerating enemies and bypasses regeneration with DoT. Frost Tower is completely useless (immune). Fire damage from upgrades deals bonus damage.
 
 At 3000 HP with regeneration, missing the Poison counter can make this boss unkillable.
 
-**Counters:** [[Poison Tower]] (mandatory — 50% bonus vs regenerating), [[Arrow Tower]] (fire rate prevents healing), fire-upgraded towers
+**Counters:** [[Poison Tower]] (mandatory — +100% bonus vs regenerating), [[Arrow Tower]] (fire rate prevents healing), fire-upgraded towers
 
 **Avoid:** [[Frost Tower]] — immune.
 

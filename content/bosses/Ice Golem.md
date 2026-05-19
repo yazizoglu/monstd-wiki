@@ -22,7 +22,7 @@ The Ice Golem is the first boss of the [[Level 3|Frozen Tundra]] — a towering 
 
 ## Traits
 
-- **Frost Immune** — Immune to Frost damage. Fire deals 50% bonus damage.
+- **Frost Immune** — Immune to Frost damage. Fire deals +85% bonus damage.
 - **Armor Plated** — 40% Physical reduction. Lightning deals bonus damage.
 
 ---

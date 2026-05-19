@@ -22,7 +22,7 @@ The Golem is the second boss of the [[Level 1|Cursed Wilds]] — a massive stone
 
 ## Traits
 
-- **Armor Plated** — Physical damage heavily reduced. Lightning deals 35% bonus damage.
+- **Armor Plated** — Physical damage heavily reduced. Lightning deals +75% bonus damage.
 - **Poison Resist** — Immune to Poison damage.
 
 ---
