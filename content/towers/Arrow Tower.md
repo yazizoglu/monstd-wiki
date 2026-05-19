@@ -66,3 +66,42 @@ The Arrow Tower is the foundational defensive unit in MonsTD. It fires single-ta
 - Place early at high-traffic chokepoints
 - Always station at least one on flyer-heavy levels ([[Level 2]], [[Level 3]])
 - Prioritize range upgrades to extend coverage arcs
+
+---
+
+## Upgrade Paths
+
+Towers reach **Level 2** with a single upgrade. At **Level 2**, choosing the next upgrade locks you into one of two paths (A or B) through Level 5.
+
+| Level | Upgrade Cost | Damage | Fire Rate | Range |
+|---|---|---|---|---|
+| 1 — Base | 60g (build) | 18 | 1.8/s | 120 |
+| 2 | 72g | 27 | 2.1/s | 130 |
+
+---
+
+### Path A — Sharpshooter
+*Single target · Armor pierce*
+
+Transforms the Arrow Tower into a precision boss killer. Gains 40% armor pierce — armored enemies (Orcs, Trolls, Golems) receive 40% less of the Physical damage reduction they would normally apply. Best against armored waves and boss encounters.
+
+| Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
+|---|---|---|---|---|---|
+| 3 | 120g | 58 | 2.1/s | 140 | 40% armor pierce |
+| 4 | 180g | 82 | 2.3/s | 155 | — |
+| 5 | 252g | 95 | 2.5/s | 170 | — |
+
+---
+
+### Path B — Storm Nest
+*4 targets · Swarm killer*
+
+Trades single-target efficiency for simultaneous multi-fire. Each attack hits 4 enemies at once. Per-target damage is lower, but total output against packed waves (Goblins, Imps) is significantly higher. The best path for flying enemy coverage on dense vi maps.
+
+| Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
+|---|---|---|---|---|---|
+| 3 | 120g | 40 | 2.8/s | 130 | 4 simultaneous targets |
+| 4 | 180g | 48 | 3.2/s | 135 | — |
+| 5 | 252g | 55 | 3.5/s | 140 | — |
+
+**Path A vs Path B:** Choose A when your build already handles swarms (Fire Tower present) and you need armor penetration. Choose B when flying or goblin-dense waves are the main threat and you need area presence.
