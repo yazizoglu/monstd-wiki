@@ -24,17 +24,17 @@ TowerPower = DPS × Coverage × Utility × Reliability
 | **Utility** | Savaş dışı değer (slow, DoT kalıcılığı) | Frost slow=2.0, Poison DoT=1.3, Fire burn=1.1 |
 | **Reliability** | Hedef tutma tutarlılığı | Yüksek range/rate=1.2, Düşük fire rate=0.7 |
 
-### Hesaplanmış Tower Power (base stats)
+### Hesaplanmış Tower Power (base stats — v0.22.0)
 
 | Tower | Damage | FireRate | DPS | Coverage | Utility | Reliability | **Power** | Hedef |
 |-------|--------|----------|-----|----------|---------|-------------|-----------|-------|
 | Arrow | 18 | 1.8/s | 32.4 | 1.0 | 1.0 | 1.2 | **38.9** | 40–45 ✓ |
 | Frost | 30 | 1.1/s | 33.0 | 1.0 | 2.0 | 1.0 | **66.0** | 60–70 ✓ |
 | Fire | 50 | 0.7/s | 35.0 | 1.5 | 1.1 | 0.7 | **40.4** | 55–65 ← **düşük** |
-| Lightning | 48 | 1.1/s | 52.8 | 2.5 | 1.0 | 1.1 | **145.2** | 65–75 ← **3× fazla** |
+| Lightning | 40 | 1.0/s | 40.0 | 2.5 | 1.0 | 1.1 | **110.0** | 65–75 ← **fazla** |
 | Poison | 30 | 1.1/s | 33.0 | 1.2 | 1.3 | 0.9 | **46.3** | 55–65 ← **düşük** |
 
-> **Lightning 3.7× Arrow Power.** Tek tower meta bundan kaynaklanıyor.
+> **Not (v0.21.0 nerf):** Lightning base damage 48→40, fireRate 1.1→1.0, chain default 2→1 bounce olarak güncellendi. Power 145→110'a düştü ama hâlâ hedefin üzerinde. Tam analiz: [[internal/balance/Game_Balance_System]]
 
 ---
 
@@ -171,19 +171,17 @@ Hard modunda tehdit ~%89 artıyor. Gelir ise wave bonus ×0.7 ve start gold 75g 
 
 ## 6. Tespit Edilen İmbalanslar
 
-### I. Lightning Tower dominant (en kritik)
+### I. Lightning Tower (v0.21.0 sonrası durum)
 
-| Metrik | Değer | Hedef |
-|--------|-------|-------|
-| Base Power | 145.2 | 65–75 |
-| DPS vs Armored | 71.3 | ~45 |
-| Efektif chain DPS (3 hedef) | 158.4 | ~90 |
+| Metrik | Eski (v0.19) | Güncel (v0.22) | Hedef |
+|--------|-------------|---------------|-------|
+| Base Power | 145.2 | 110.0 | 65–75 |
+| Base Damage | 48 | **40** | — |
+| Base Fire Rate | 1.1/s | **1.0/s** | — |
+| Default chain bounces | 2 | **1** | — |
+| Chain damage fall-off | — | **×0.7/bounce** | — |
 
-**Kök neden:** baseDamage=48 diğerlerinden %46 yüksek (avg 30–35) + chain Coverage=2.5 + armor bonus 1.35. Üçü üst üste.
-
-**Rebalance önerisi:**
-- baseDamage: 48 → 32 (DPS: 52.8 → 35.2)
-- Sonuç Power: 35.2 × 2.5 × 1.0 × 1.1 = **96.8** (hâlâ hedefe yakın, chain upgrade ile diferansiye edilir)
+Nerf sonrası base Power 110 → hâlâ hedef 65–75'in üstünde. Max level (Lv5) analizi ve Arrow PathB dengesizliği için bkz. [[internal/balance/Game_Balance_System]].
 
 ### II. Fire Tower underpowered
 
@@ -248,4 +246,4 @@ S=Güçlü, A=İyi, B=Normal, C=Zayıf, F=İşe yaramaz
 
 ---
 
-*Son güncelleme: v0.19.0. Bu belge TowerNode.swift ve EnemyNode.swift kaynak koduna dayalıdır — değerler değişirse güncellenmeli.*
+*Son güncelleme: v0.22.0. Tam çatı analizi ve action items için bkz. [[internal/balance/Game_Balance_System]].*

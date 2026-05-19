@@ -66,7 +66,7 @@ ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 |------|------|----|-------|-----------|--------|
 | [[Ice Golem]] | 5 | 1100 | 32 | **915** | iceImmune + armor |
 | [[Frozen Knight]] | 10 | 1750 | 48 | **2688** | iceImmune + lightningResist + armor |
-| [[Vampire]] | 15 | 3000 | 50 | **5070** | regenerating + iceImmune |
+| [[Bosses/Skeleton Warrior\|Skeleton Warrior]] | 15 | 2800 | 46 | **3864** | armorPlated + poisonResist |
 | [[Lich]] | 20 | 3600 | 34 | **3182** | iceImmune |
 | [[Frostmourne Demon]] | 25 | 6000 | 26 | **5616** | iceImmune + lightningResist + armor |
 
@@ -77,7 +77,8 @@ ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 - Standard enemy hedef aralığı: **80–350**
 - Boss Wave 5 hedef aralığı: **350–1000**
 - Boss Wave 25 hedef aralığı: **3000–6000**
-- Vampire (Threat 5070) Map 2 ve Map 3'te aynı boss — yüksek threat regenerating+immunity kombinasyonundan geliyor; Poison Tower olmadan bu boss savunulamaz.
+- Vampire (Threat 5070) Map 2'de W15 boss — yüksek threat regenerating+iceImmune kombinasyonundan; Poison Tower olmadan bu boss savunulamaz.
+- Skeleton Warrior (Threat 3864) Map 3 W15 boss — Medusa (1456) ile kıyaslandığında 2.6× daha yüksek Threat; EHP analizi için bkz. [[internal/balance/Game_Balance_System]].
 
 ---
 
@@ -89,4 +90,4 @@ ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 4. Threat çok düşükse: grup sayısını artır veya stats yükselt
 5. İlk göründüğü wave'de playtest yap
 
-*Son güncelleme: v0.19.0. Tam formül ve tower power modeli için bkz. [[internal/balance/Balance Model]].*
+*Son güncelleme: v0.22.0. Map 3 Wave 15: Vampire → Skeleton Warrior. Tam formül ve power modeli: [[internal/balance/Balance Model]], tam çatı analizi: [[internal/balance/Game_Balance_System]].*
