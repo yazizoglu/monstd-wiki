@@ -30,11 +30,12 @@ TowerPower = DPS × Coverage × Utility × Reliability
 |-------|--------|----------|-----|----------|---------|-------------|-----------|-------|
 | Arrow | 18 | 1.8/s | 32.4 | 1.0 | 1.0 | 1.2 | **38.9** | 40–45 ✓ |
 | Frost | 30 | 1.1/s | 33.0 | 1.0 | 2.0 | 1.0 | **66.0** | 60–70 ✓ |
-| Fire | 50 | 0.7/s | 35.0 | 1.5 | 1.1 | 0.7 | **40.4** | 55–65 ← **düşük** |
+| Fire | 50 | **0.85/s** | **42.5** | 1.5 | 1.1 | 0.85 | **59.6** | 55–65 ✓ |
 | Lightning | 40 | 1.0/s | 40.0 | 2.5 | 1.0 | 1.1 | **110.0** | 65–75 ← **fazla** |
-| Poison | 30 | 1.1/s | 33.0 | 1.2 | 1.3 | 0.9 | **46.3** | 55–65 ← **düşük** |
+| Poison | **36** | 1.1/s | **39.6** | 1.2 | 1.3 | 0.9 | **55.7** | 55–65 ✓ |
 
-> **Not (v0.21.0 nerf):** Lightning base damage 48→40, fireRate 1.1→1.0, chain default 2→1 bounce olarak güncellendi. Power 145→110'a düştü ama hâlâ hedefin üzerinde. Tam analiz: [[internal/balance/Game_Balance_System]]
+> **Not (v0.21.0 nerf):** Lightning base damage 48→40, fireRate 1.1→1.0, chain default 2→1 bounce. Power 145→110. Hâlâ hedefin üzerinde; Lv5 analizi: [[internal/balance/Game_Balance_System]]
+> **Not (v0.22.0 buff):** Fire fireRate 0.7→0.85, Poison baseDamage 30→36. Her ikisi de hedef aralığına girdi.
 
 ---
 
@@ -98,7 +99,7 @@ ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 | Boss | Wave | HP | Speed | SpeedM | AbilM | ResistM | **Threat** | Traits |
 |------|------|----|-------|--------|-------|---------|-----------|--------|
 | Ice Golem | 5 | 1100 | 32 | 0.64 | 1.0 | 1.3 | **915** | iceImmune + armor |
-| Frozen Knight | 10 | 1750 | 48 | 0.96 | 1.0 | 1.6 | **2688** | iceImmune + lightningResist + armor |
+| Frozen Knight | 10 | 1750 | 48 | 0.96 | 1.0 | **1.3** | **2184** | iceImmune (lightningResist kaldırıldı v0.22) |
 | Vampire | 15 | 3000 | 50 | 1.00 | 1.3 | 1.3 | **5070** | regenerating + iceImmune |
 | Lich | 20 | 3600 | 34 | 0.68 | 1.0 | 1.3 | **3182** | iceImmune |
 | Frostmourne Demon | 25 | 6000 | 26 | 0.52 | 1.0 | 1.8 | **5616** | iceImmune + lightningResist + armor |
@@ -113,13 +114,13 @@ Base DPS değerleri (kaynak koddan):
 |-------|----------|---------|-----------|-----------|---------------|--------------|--------------------|-----------------|----------|
 | Arrow | 32.4 | 32.4 | **21.1** | **42.1** | 32.4 | 32.4 | 32.4 | 32.4 | 32.4 |
 | Frost | 33.0 | 33.0 | 33.0 | — | **49.5** | **8.3** | 33.0 | 33.0 | 33.0 |
-| Fire | 35.0 | 35.0 | 35.0 | — | **8.8** | **52.5** | 35.0 | 35.0 | 35.0 |
-| Lightning | 52.8 | 52.8 | **71.3** | 52.8 | 52.8 | **31.7** | **15.8** | 52.8 | 52.8 |
-| Poison | 33.0 | 33.0 | 33.0 | — | 33.0 | 33.0 | 33.0 | **8.3** | **49.5** |
+| Fire | **42.5** | 42.5 | 42.5 | — | **10.6** | **78.6** | 42.5 | 42.5 | 42.5 |
+| Lightning | 40.0 | 40.0 | **70.0** | 40.0 | 40.0 | **24.0** | **12.0** | 40.0 | 40.0 |
+| Poison | **39.6** | 39.6 | 39.6 | — | 39.6 | 39.6 | 39.6 | **9.9** | **79.2** |
 
-> **Kritik:** Lightning Armored'a karşı 71.3 DPS çıkarıyor. Arrow'un (21.1) 3.4×'i. Bu, Lightning'i armor meta'sında vazgeçilmez kılıyor.
+> **Kritik:** Lightning Armored'a karşı 70.0 DPS çıkarıyor. Arrow'un (21.1) 3.3×'i. Bu, Lightning'i armor meta'sında vazgeçilmez kılıyor.
 
-> **Kritik:** Frostmourne Demon'a karşı aktif olan tower'lar: Fire(52.5) + Poison(33.0) + Arrow(32.4) = toplam ~118 DPS. Lightning(15.8) ve Frost(8.3) pratikte etkisiz. Bu "2-tower zorunluluğu" build çeşitliliğini yok ediyor.
+> **Kritik:** Frostmourne Demon'a karşı aktif olan tower'lar: Fire(10.6→AoE ile daha katkılı) + Poison(39.6) + Arrow(32.4) = genel dağılım iyileşti. Lightning(12.0) ve Frost(8.3) hâlâ pratikte etkisiz bu bossa karşı.
 
 ---
 
@@ -150,22 +151,24 @@ Tahmini wave budget. Her wave için: `Σ(düşman threat × düşman sayısı)`.
 
 | Difficulty | HP Mult | Spawn Interval | Wave Bonus Mult | Start Gold | Lives |
 |------------|---------|----------------|-----------------|------------|-------|
-| Easy | ×0.65 | 1.00s | ×1.4 | 130g | 30 |
+| Easy | ×0.70 | 1.00s | ×1.30 | 130g | 30 |
 | Normal | ×1.00 | 0.70s | ×1.0 | 95g | 20 |
-| Hard | ×1.40 | 0.52s | ×0.7 | 75g | 15 |
+| Hard | ×1.50 | 0.62s | ×0.75 | 75g | 15 |
+
+> v0.22.0 değişiklikleri: Easy HP 0.65→0.70 (çok ezici idi), Easy wavebonus 1.4→1.30, Hard HP 1.40→1.50, Hard spawn 0.52→0.62s (0.52 çok agresifti), Hard wavebonus 0.70→0.75.
 
 ### Net Tehdit Farkı (Hard vs Normal)
 
 ```
-Threat(Hard) / Threat(Normal) = HP×1.40 × (spawnInterval_Normal / spawnInterval_Hard)
-                               = 1.40 × (0.70 / 0.52)
-                               = 1.40 × 1.35
-                               ≈ 1.89×
+Threat(Hard) / Threat(Normal) = HP×1.50 × (spawnInterval_Normal / spawnInterval_Hard)
+                               = 1.50 × (0.70 / 0.62)
+                               = 1.50 × 1.13
+                               ≈ 1.69×
 ```
 
-Hard modunda tehdit ~%89 artıyor. Gelir ise wave bonus ×0.7 ve start gold 75g → yaklaşık %25 azalıyor.
+Hard modunda tehdit ~%69 artıyor. Gelir ise wave bonus ×0.75 ve start gold 75g → yaklaşık %18 azalıyor.
 
-**Sonuç:** Hard'da ~2× tehdit, ~%75 gelir = net ~2.5× daha zor. Bu matematiksel gap kasıtlıysa tutarlı, ama oyunculara hissettirilen fark çok sert.
+**Sonuç:** Hard'da ~1.7× tehdit, ~%82 gelir = net ~2× daha zor. Eski sistemin 2.5×'inden daha erişilebilir.
 
 ---
 
@@ -183,34 +186,35 @@ Hard modunda tehdit ~%89 artıyor. Gelir ise wave bonus ×0.7 ve start gold 75g 
 
 Nerf sonrası base Power 110 → hâlâ hedef 65–75'in üstünde. Max level (Lv5) analizi ve Arrow PathB dengesizliği için bkz. [[internal/balance/Game_Balance_System]].
 
-### II. Fire Tower underpowered
+### II. Fire Tower underpowered ✅ ÇÖZÜLDÜ (v0.22.0)
 
-| Metrik | Değer | Hedef |
-|--------|-------|-------|
-| Base Power | 40.4 | 55–65 |
-| Fire rate | 0.7/s | 0.85/s |
+| Metrik | Önceki | Sonraki |
+|--------|--------|---------|
+| Base Power | 40.4 | **59.6** |
+| Fire rate | 0.7/s | **0.85/s** |
+| Base DPS | 35.0 | **42.5** |
 
-**Kök neden:** AoE avantajı (Coverage=1.5) düşük fire rate (Reliability=0.7) ile dengeleniyor ama bu fazla cezalandırıcı. Coverage avantajı reliability kaybını tam telafi etmiyor.
+baseFireRate 0.7→0.85 ile Power 59.6'ya ulaştı, hedef 55–65 aralığında ✓
 
-**Rebalance önerisi:**
-- baseFireRate: 0.7 → 0.85 (DPS: 35.0 → 42.5)
-- Sonuç Power: 42.5 × 1.5 × 1.1 × 0.85 = **59.6** ✓
+### III. Poison Tower underpowered ✅ ÇÖZÜLDÜ (v0.22.0)
 
-### III. Poison Tower underpowered
+| Metrik | Önceki | Sonraki |
+|--------|--------|---------|
+| Base Power | 46.3 | **55.7** |
+| baseDamage | 30 | **36** |
+| Base DPS | 33.0 | **39.6** |
+| vs Regenerating | 49.5 DPS | **79.2 DPS** |
 
-| Metrik | Değer | Hedef |
-|--------|-------|-------|
-| Base Power | 46.3 | 55–65 |
-| vs Regenerating | 49.5 DPS | yeterli |
-| vs Poison Resist | 8.3 DPS | — |
+baseDamage 30→36 ile Power 55.7'ye ulaştı, hedef 55–65 aralığında ✓. Regen counter rolü önemli ölçüde güçlendi.
 
-**Kök neden:** DoT spread (Coverage=1.2) ve persist (Utility=1.3) avantajları baseDamage=30 ile yetersiz kalıyor. Regen counter rolünü oynayabiliyor ama genel DPS rekabetçi değil.
+### IV. FrozenKnight dual-resist ✅ ÇÖZÜLDÜ (v0.22.0)
 
-**Rebalance önerisi:**
-- baseDamage: 30 → 36 (DPS: 33.0 → 39.6)
-- Sonuç Power: 39.6 × 1.2 × 1.3 × 0.9 = **55.7** ✓
+iceImmune (×0.60) + lightningResist (×0.30) = ×0.18 efektif lightning (82% resist) stacking, pratik olarak kullanılamaz.
 
-### IV. Boss resist duvarı çok sert (Map 3)
+**Uygulanan fix:** FrozenKnight traits: `[.iceImmune, .lightningResist]` → `[.iceImmune]`. ResistM 1.6→1.3, Threat 2688→2184.
+FrostmournDemon (final boss) dual-resist koruyor — son boss için bu seviye kısıtlama tasarım gereği.
+
+### V. Boss resist duvarı çok sert (Map 3)
 
 Frostmourne Demon'a karşı aktif tower sayısı: 2/5 (Fire + Poison). Lightning ve Frost pratikte etkisiz.
 
@@ -228,9 +232,9 @@ Frostmourne Demon'a karşı aktif tower sayısı: 2/5 (Fire + Poison). Lightning
 |-------|-------|-------|-------|
 | Arrow | 38.9 | 40–45 | ✓ |
 | Frost | 66.0 | 60–70 | ✓ |
-| Fire | 40.4 | 55–65 | +15–25 |
-| Lightning | 145.2 | 65–75 | −70 |
-| Poison | 46.3 | 55–65 | +10–20 |
+| Fire | **59.6** | 55–65 | ✓ |
+| Lightning | 110.0 | 65–75 | −35 (hâlâ yüksek) |
+| Poison | **55.7** | 55–65 | ✓ |
 
 ### Tower Role Matrix
 
@@ -246,4 +250,4 @@ S=Güçlü, A=İyi, B=Normal, C=Zayıf, F=İşe yaramaz
 
 ---
 
-*Son güncelleme: v0.22.0. Tam çatı analizi ve action items için bkz. [[internal/balance/Game_Balance_System]].*
+*Son güncelleme: v0.22.0 — Fire/Poison buff, FrozenKnight resist fix, Easy/Hard difficulty rebalance, Arrow PathB nerf, Skeleton Warrior HP. Tam çatı analizi ve action items için bkz. [[internal/balance/Game_Balance_System]].*
