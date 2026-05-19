@@ -41,7 +41,7 @@ Final bosses (wave 25) carry a 10-life penalty on escape.
 |---|---|---|---|
 | 5 | [[Ice Golem]] | 1100 | Frost Immune, Armor |
 | 10 | [[Frozen Knight]] | 1750 | Frost Immune, Lightning Immune, Heavy Armor |
-| 15 | [[Vampire]] | 3000 | Regenerating, Frost Immune |
+| 15 | [[Skeleton Warrior]] | 2800 | Armor, Poison Resist |
 | 20 | [[Lich]] | 3600 | Frost Immune |
 | 25 | [[Frostmourne Demon]] | 6000 | Frost Immune, Lightning Immune, Heavy Armor |
 
@@ -51,11 +51,11 @@ Final bosses (wave 25) carry a 10-life penalty on escape.
 
 | Trait | Resistant To | Weak To |
 |---|---|---|
-| Fire Immune | Fire (−75%) | Frost (+50%) |
-| Frost Immune | Frost (−75%) | Fire (+50%) |
+| Fire Immune | Fire (−75%) | Frost (+85%) |
+| Frost Immune | Frost (−75%) | Fire (+85%) |
 | Lightning Resist | Lightning (−70%) | — |
 | Poison Resist | Poison (−75%) | — |
-| Armor Plated | Physical (−35%) | Lightning (+35%) |
-| Regenerating | — | Poison (+50%) |
+| Armor Plated | Physical (−35%) | Lightning (+75%) |
+| Regenerating | — | Poison (+100%) |
 
 See [[Damage Types Guide]] for full mechanics.

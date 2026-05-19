@@ -25,7 +25,7 @@ The Frozen Tundra is the most challenging campaign level. Every boss is immune t
 
 - Frost immunity on all bosses — [[Frost Tower]] damage is wasted on bosses
 - Lightning immunity ([[Frozen Knight]], [[Frostmourne Demon]]) — removes armor counter on hardest bosses
-- Regeneration ([[Vampire]] boss, wave 15) — requires Poison
+- Heavy armor + Poison Resist ([[Skeleton Warrior]] boss, wave 15) — Lightning primary counter
 - [[Orc]] ground enemies (from wave 6) — armored at medium speed
 
 ---
@@ -34,7 +34,7 @@ The Frozen Tundra is the most challenging campaign level. Every boss is immune t
 
 | Tower | Priority | Reason |
 |---|---|---|
-| [[Poison Tower]] | Essential | Only DoT source; counters Vampire regeneration |
+| [[Poison Tower]] | Essential | Only DoT source; counters Orc/Gnoll health pools (avoid vs Skeleton Warrior) |
 | Fire-upgraded towers | Essential | Ice weakness on all bosses; Frostmourne Demon counter |
 | [[Arrow Tower]] | High | Volume damage, no resist penalties |
 | [[Lightning Tower]] | Medium | Armor pierce on Orcs; useless vs 2 bosses |
@@ -52,7 +52,7 @@ The Frozen Tundra is the most challenging campaign level. Every boss is immune t
 | 6–9 | [[Goblin]], [[Troll]], [[Orc]] |
 | 10 | Boss — [[Frozen Knight]] |
 | 11–14 | [[Goblin]], [[Troll]], [[Orc]] |
-| 15 | Boss — [[Vampire]] |
+| 15 | Boss — [[Skeleton Warrior]] |
 | 16–19 | [[Goblin]], [[Troll]], [[Orc]] |
 | 20 | Boss — [[Lich]] |
 | 21–24 | Heavy mix: Troll, Orc |
@@ -66,7 +66,7 @@ The Frozen Tundra is the most challenging campaign level. Every boss is immune t
 |---|---|---|---|
 | 5 | [[Ice Golem]] | 1100 | Fire, Lightning |
 | 10 | [[Frozen Knight]] | 1750 | Fire, Poison, Arrow |
-| 15 | [[Vampire]] | 3000 | Poison (mandatory) |
+| 15 | [[Skeleton Warrior]] | 2800 | Lightning (armor), Fire (unresisted) |
 | 20 | [[Lich]] | 3600 | Fire, Poison |
 | 25 | [[Frostmourne Demon]] | 6000 | Fire (mandatory), Poison |
 
