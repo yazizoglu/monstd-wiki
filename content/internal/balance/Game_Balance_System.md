@@ -162,86 +162,68 @@ Wave 10 bossları:
 
 *FrozenKnight iceImmune×lightningResist birlikte = ×0.18 lightning → 9722 EHP (pratikte işe yaramaz)
 
-Wave 15 bossları — **en kritik dengesizlik:**
-| Boss | Map | EHP (phys) | EHP (lightn) | EHP (fire) | **Ort. EHP** | Medusa'ya oran |
-|------|-----|------------|--------------|------------|--------------|----------------|
-| Medusa | M1 | 1795 | 1795 | 1795 | **1795** | 1.0× (baseline) |
-| Vampire | M2 | 4000 | 4000 | 2162 | **3387** | **1.9×** |
-| Skeleton Warrior | M3 | 6154 | 2286 | 4000 | **4147** | **2.3×** ⚠️ |
+Wave 15 bossları (v0.22.0 sonrası):
+| Boss | Map | HP | EHP (phys) | EHP (lightn) | EHP (fire) | **Ort. EHP** | Medusa'ya oran |
+|------|-----|----|------------|--------------|------------|--------------|----------------|
+| Medusa | M1 | 1400 | 1795 | 1795 | 1795 | **1795** | 1.0× (baseline) |
+| Vampire | M2 | **2500** | 3333 | 3333 | 1802 | **2823** | **1.57×** ↓ |
+| Skeleton Warrior | M3 | **2000** | 4396 | 1633 | 2857 | **2962** | **1.65×** ↓ |
 
-Hedef: aynı wave pozisyonundaki bosslar ±25% EHP içinde olmalı (1.25× max).  
-Şu an W15 aralığı: 1× → 2.3× → bu 2.3 katı fazla.
+Hedef ±25% (1.25×). v0.22.0 öncesi: 2.3× (SkW) ve 1.9× (Vamp). Sonrası: ~1.65× — hâlâ hedefin biraz üstünde ama oynanabilir aralıkta.
 
 ---
 
 ## 7. Difficulty Analizi
 
-### Mevcut Değerler
+### Mevcut Değerler (v0.22.0 — uygulandı)
 
 | Difficulty | HP Çarpanı | Spawn Aralığı | Başlangıç Altını | Can | Wave Bonus |
 |------------|-----------|--------------|-----------------|-----|------------|
-| Easy | ×0.65 | 1.00s | 130g | 30 | ×1.4 |
+| Easy | ×0.70 | 1.00s | 130g | 30 | ×1.30 |
 | Normal | ×1.00 | 0.70s | 95g | 20 | ×1.0 |
-| Hard | ×1.40 | 0.52s | 75g | 15 | ×0.70 |
+| Hard | ×1.50 | 0.62s | 75g | 15 | ×0.75 |
 
-### Gerçek Zorluk Artışı (Hard vs Normal)
+### Gerçek Zorluk Artışı (Hard vs Normal — v0.22.0)
 
 ```
-Tehdit artışı  = HP×1.40 × (0.70s/0.52s)  = 1.40 × 1.35 = 1.89×
-Gelir azalışı  = wave bonus ×0.70, start gold −21%     ≈ −25%
-Net etki       ≈ 2.5× daha zor
+Tehdit artışı  = HP×1.50 × (0.70s/0.62s)  = 1.50 × 1.13 = 1.69×
+Gelir azalışı  = wave bonus ×0.75, start gold −21%     ≈ −18%
+Net etki       ≈ 2.0× daha zor (eski sistem 2.5× idi)
 ```
 
-Hard modunda spawn hızı artışı (0.52s) oyuncuya gösterilmiyor — UI sadece HP artışını ima ediyor. Bu, beklenti yönetimini bozuyor.
-
-### Önerilen Değerler
-
-| Difficulty | HP | Speed (enemy move) | Spawn Aralığı | Reward Çarpanı |
-|------------|----|--------------------|--------------|----------------|
-| Easy | ×0.65 | ×0.95 (hafif yavaş) | 0.95s | ×1.15 |
-| Normal | ×1.00 | ×1.00 | 0.70s | ×1.00 |
-| Hard | ×1.20 | ×1.10 (hız artar) | 0.62s | ×0.90 |
-
-Değişiklikler: Hard HP ×1.40→×1.20 (spawn rate farkı kompanse edildi), enemy speed Hard'da +%10, oyuncunun gördüğü değişiklik.
+v0.22.0 öncesi: Easy ×0.65 / Hard ×1.40 / Hard spawn 0.52s → net 2.5× fark. Yeni değerler daha erişilebilir Hard sağlıyor.
 
 ---
 
 ## 8. Tespit Edilen Dengesizlikler — Action Items
 
-### [KRİTİK] Arrow PathB (Storm Nest) maliyet verimliliği
+### ✅ [KRİTİK] Arrow PathB (Storm Nest) maliyet verimliliği — ÇÖZÜLDÜ v0.22.0
 
-**Durum:** Power/1000g = 845, Lightning PathA = 119 → 7.1× fark  
-**Kök neden:** splitTargets=3 + ateşHızı=3.5/s → 3 hedefe eşzamanlı 192.5 DPS, toplam 578 efektif  
-**Seçenek A** (tercih): splitTargets = 3→2, damage = 55→50  
-**Seçenek B**: Lv3-5 upgrade maliyetlerini 1.5× artır  
-**Etki:** En ucuz kulenin swarm temizleme dominansı kırılır
+**Uygulanan fix:** splitTargets = 3→2, Lv5 damage = 55→50  
+**Sonuç:** Power/1000g 845→~512 (hedef <600 ✓)
 
-### [ORTA] Wave 15 Boss EHP farkı
+### ✅ [ORTA] Wave 15 Boss EHP farkı — ÇÖZÜLDÜ v0.22.0
 
-**Durum:** Medusa 1795 EHP, Skeleton Warrior 4147 EHP → 2.3× fark  
-**Kök neden:** Skeleton Warrior'ın hem 2800 HP hem armorPlated trait'i var  
-**Seçenek A** (tercih): Skeleton Warrior HP 2800→2000  
-**Seçenek B**: armorPlated trait kaldır, sadece armor=0.30 kalsın  
-**Seçenek A formülü:** 2000 × 0.70 × 0.65 = 910 phys EHP → Medusa ile daha dengeli
+**Uygulanan fix:** Skeleton Warrior HP 2800→2000, Vampire HP 3000→2500  
+**Sonuç:** Skeleton Warrior Medusa'ya oranı 2.3×→~1.65×, Vampire 1.9×→~1.6×
 
-### [ORTA] FrozenKnight ve Frostmourn Demon çift direnç sorunu
+### ✅ [ORTA] FrozenKnight çift direnç sorunu — ÇÖZÜLDÜ v0.22.0
 
-**Durum:** iceImmune × lightningResist = ×0.60 × ×0.30 = ×0.18 lightning (82% resist!)  
-**Sonuç:** Lightning pratikte kullanılamaz, sadece Fire + Physical + Arcane etkili  
-**Seçenek A** (tercih): FrozenKnight'tan lightningResist kaldır (iceImmune yeterli)  
-**Seçenek B**: lightning vs iceImmune ×0.60→×0.75 (daha az sert)  
-**Etki:** Map3'te build çeşitliliği artar
+**Uygulanan fix:** FrozenKnight traits: `[.iceImmune, .lightningResist]` → `[.iceImmune]`  
+**Sonuç:** Lightning efektif direnci %82→%40. FrostmournDemon dual-resist koruyor (final boss tasarım gereği).
 
-### [KÜÇÜK] Hard difficulty spawn rate görünmez nerf
+### ✅ [KÜÇÜK] Hard difficulty spawn rate görünmez nerf — ÇÖZÜLDÜ v0.22.0
 
-**Durum:** Spawn aralığı 0.52s (Normal 0.70s) — UI'da gösterilmiyor  
-**Düzeltme:** Difficulty description'a spawn rate'i ekle, ya da yukarıdaki önerilen değerlere geç
+**Uygulanan fix:** Hard spawn 0.52s→0.62s, Hard HP ×1.40→×1.50, Easy HP ×0.65→×0.70  
+**Sonuç:** Hard net zorluk ~2.5×→~2.0× (daha erişilebilir ama hâlâ belirgin fark)
 
-### [KÜÇÜK] armorPlated yorum satırı hatası
+### ✅ [KÜÇÜK] armorPlated yorum satırı hatası — ÇÖZÜLDÜ v0.22.0
 
-**Durum:** `EnemyNode.swift:8` yorum "%50 direnç" yazıyor, kod ×0.65 uyguluyor (35%)  
-**Gerçek:** Troll (armor=0): 35% reduction. Orc (armor=0.25): ~51% combined (yorum yaklaşık doğru ama sadece Orc için)  
-**Düzeltme:** Yorumu → `// Physical hasarına 35% direnç (trait); base armor ile birlikte ~50% olabilir`
+**Uygulanan fix:** `EnemyNode.swift:8` yorum güncellendi → "Physical hasarına %35 direnç (trait); base armor ile birlikte ~%50 olabilir"
+
+---
+
+> Tüm action items tamamlandı. Yeni dengesizlik tespiti için [[internal/balance/Tower Clearance Formula]] ve [[internal/balance/Balance Model]] referans alın.
 
 ---
 
