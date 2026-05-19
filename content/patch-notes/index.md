@@ -13,6 +13,7 @@ All version history and balance changes for MonsTD.
 
 | Version | Date | Summary |
 |---|---|---|
+| [[Patch 0.22.0]] | 2026-05 | Skeleton Warrior, Upgrade Preview & Tutorial Overhaul |
 | [[Patch 0.21.0]] | 2026-05 | Lightning Nerf & Knight → Orc Rename |
 | [[Patch 0.20.0]] | 2026-05 | Enemy Rework, Elemental Balance & Map Fixes |
 | [[Patch 0.19.0]] | 2026-05 | Lightning Tower, Sound Engine & Game Feel |
