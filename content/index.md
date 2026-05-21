@@ -68,8 +68,15 @@ Understanding resistances is the core skill that separates good players from gre
 
 ---
 
+### Endless Mode
+Infinite-wave survival on any of the three maps. Unlocked after clearing the full Cursed Wilds island.
+
+→ [[Endless Mode]]
+
+---
+
 ### Patch Notes
-[[Patch 0.1.0]] — Initial release
+[[Patch 0.23.0]] — Endless Mode, Rune Pip Arc, Daily Top Builds
 
 → [[patch-notes/index|All Patch Notes]]
 

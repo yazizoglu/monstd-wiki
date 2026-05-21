@@ -61,13 +61,35 @@ Bosses are hand-tuned, not formula-scaled. Target:
 
 ## Endless Mode Scaling
 
-After wave 25, Endless Mode continues with exponential scaling:
+After wave 25, Endless Mode continues with three compounding HP stages and a parallel speed/economy curve. See [[Endless Mode]] for the player-facing reference.
 
-| Wave | HP Multiplier (vs wave 25) | Notes |
+### HP Scaling (Source-of-Truth Formula)
+
+| Wave Range | HP Multiplier | Per-Wave Compounding |
 |---|---|---|
-| 26–35 | 1.0–1.5× | Controlled scaling |
-| 36–50 | 1.5–3.0× | Noticeable difficulty jump |
-| 51–75 | 3.0–8.0× | Expert range |
-| 75+ | 8×+ | Diminishing returns, challenge ceiling |
+| 1–25 | ×1.0 | Campaign baseline |
+| 26–50 | `pow(1.06, wave − 25)` | +6%/wave |
+| 51–75 | `stage50 × pow(1.04, wave − 50)` | +4%/wave |
+| 76+ | `stage75 × pow(1.025, wave − 75)` | +2.5%/wave |
 
-Leaderboard scores in Endless Mode are the primary competitive metric.
+Constants:
+- `stage50 = pow(1.06, 25) ≈ 4.292`
+- `stage75 = stage50 × pow(1.04, 25) ≈ 11.467`
+
+Reference points: W30 ≈1.34×, W40 ≈2.40×, W50 ≈4.29×, W60 ≈6.33×, W75 ≈11.44×, W100 ≈18.4×, W125 ≈27.2×.
+
+### Speed Scaling
+
+`min(1.50, 1.0 + (wave − 25) / 10.0 × 0.05)` — +5% per 10 waves past W25, hard-capped at ×1.50 (reached at W125).
+
+### Economy Scaling (Wave Bonus)
+
+`1.0 + (wave − 25) / 10.0 × 0.15` — +15% per 10 waves past W25, applied to the end-of-wave gold bonus only. No cap.
+
+### Mode Configuration
+
+- No difficulty selector — Normal economy (tower costs, starting gold) always
+- All 3 maps unlock together once the Cursed Wilds **island** (cw1–cw4) is cleared
+- Bosses spawn every 5 waves from W26; every 10th wave is a mega-boss (separate rotation pool)
+
+Leaderboard scores in Endless Mode are the primary competitive metric. High scores are saved per map.

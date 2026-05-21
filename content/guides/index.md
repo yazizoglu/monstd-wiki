@@ -23,7 +23,7 @@ Strategy guides and reference material for MonsTD players.
 - **New player?** Start with the [[Beginner Guide]]
 - **Stuck on a boss?** See [[bosses/index|Boss Roster]] for resistances and counters
 - **Building wrong towers?** Read [[Damage Types Guide]] for the matchup system
-- **Endless Mode?** Check [[enemies/index|Enemy Roster]] for trait reference
+- **Endless Mode?** See [[Endless Mode]] for scaling, boss rotation, and map composition
 
 ---
 
