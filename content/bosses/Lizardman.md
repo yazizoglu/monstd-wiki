@@ -34,6 +34,21 @@ The Lizardman is a raw DPS gate at wave 20. Heavy armor makes Fire Tower less ef
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Alpha Strike** | T2 | At 70% HP: +20% armor, speed ×1.3 (permanent). T3+: second at 40%. T4: third at 20% |
+| **Hatchlings** | T3 | On death: releases 1 Gnoll scout that continues toward the base. T4: releases 2 |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Alpha Strike permanently stacks armor — at T4, the Lizardman can reach near-80% physical reduction after all three triggers. Shift to Lightning and Poison before the first trigger hits. At T3+, finish with enough HP left in your base to absorb any Hatchling that slips through.
+
+---
+
 ## Appears In
 
 - [[Level 2]] — Wave 20

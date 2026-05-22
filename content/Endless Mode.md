@@ -113,19 +113,19 @@ Speed never increases past wave 125. Past the cap the only escalating pressure i
 
 ## Economy Scaling
 
-The **end-of-wave gold bonus** grows by +15% over the Normal baseline for every 10 waves beyond wave 25:
+The **end-of-wave gold bonus** grows by +30% over the Normal baseline for every 10 waves beyond wave 25:
 
 ```
-bonusMult = 1.0 + (wave − 25) / 10.0 × 0.15
+bonusMult = 1.0 + (wave − 25) / 10.0 × 0.30
 ```
 
 | Wave | Wave-Bonus Multiplier |
 |---|---|
 | 25 | ×1.00 |
-| 50 | ×1.375 |
-| 75 | ×1.75 |
-| 100 | ×2.125 |
-| 125 | ×2.50 |
+| 50 | ×1.75 |
+| 75 | ×2.50 |
+| 100 | ×3.25 |
+| 125 | ×4.00 |
 
 Kill rewards still come from individual enemies — the multiplier applies only to the **clear bonus** awarded at the end of each wave. Survive long enough and a single wave bonus will pay for a full Level 5 tower.
 

@@ -36,6 +36,21 @@ The Rat King moves at medium speed and has relatively low armor — the main cha
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Scurry** | T2 | Speed burst ×2.5 for 3s (T4: ×3.0). Cooldown 18s / 12s / 8s by tier |
+| **Plague Rats** | T2 | At 50% HP: spawns 2 fast Gnoll scouts. T3: 3 scouts. T4: 4 at 50%, 4 more at 33% |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** At T4, Plague Rats arrive in two waves (50% and 33%) totalling 8 small enemies — keep a splash or Arrow Tower available at those thresholds. Scurry at ×3 speed can cover a long path segment instantly; Frost slow ahead of the burst is critical.
+
+---
+
 ## Appears In
 
 - [[Level 2]] — Wave 10

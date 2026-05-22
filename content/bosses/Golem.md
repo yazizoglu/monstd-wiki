@@ -37,6 +37,22 @@ The Golem is the hardest boss of early Map 1. With 900 HP, 40% armor, and Poison
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Stone Skin** | T1 | Every 10s (T3: 6s, T4: 5s) — 3s full damage immunity |
+| **Granite Surge** | T2 | After Stone Skin expires: speed ×1.5 for 2s (T4: ×2.0) |
+| **Quake Step** | T3 | Shockwave petrifies all towers within 80–160pt for 1.5s. Cooldown 14s (T4: 10s) |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Hit the Golem while Stone Skin is not active — every immunity window is followed immediately by a speed burst. Pre-place high-fire-rate towers to maximize the open window between skins.
+
+---
+
 ## Appears In
 
 - [[Level 1]] — Wave 10

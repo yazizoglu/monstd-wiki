@@ -40,6 +40,20 @@ Arrow Tower is the fallback — it deals no bonus, but has no penalty either and
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Ice Charge** | T2 | Speed burst ×2.5 for 2s. Cooldown 20s / 14s / 9s by tier. T4: becomes invulnerable during charge |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Ice Charge at T4 is both fast and invulnerable — it can cover most of a path segment with zero damage taken. Place Frost Towers to slow it immediately before and after the charge window so it re-enters tower range slowly. Poison DoT keeps ticking through the invulnerability frames.
+
+---
+
 ## Appears In
 
 - [[Level 3]] — Wave 10

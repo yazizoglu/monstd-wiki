@@ -37,6 +37,21 @@ Twin Dragon demands Frost and Lightning. Physical towers (Arrow) are badly hampe
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Twin Fury** | T2 | At 50% HP: invulnerability + speed ×1.8 for 4s. T3+: second trigger at 25%. T4: "Last Breath" at 10% |
+| **Wing Buffet** | T3 | Periodically reduces all tower damage within 180pt by 35% for 2–3s. Cooldown 10s (T4: 7s) |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Twin Fury is invulnerable — pause burst abilities and let Frost/Poison DoT tick through. Wing Buffet at T3+ hits all towers in a wide radius; spread towers beyond 180pt if possible so not all DPS is suppressed simultaneously.
+
+---
+
 ## Appears In
 
 - [[Level 1]] — Wave 25 (Final Boss)

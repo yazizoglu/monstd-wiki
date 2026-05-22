@@ -42,6 +42,21 @@ Its glacial speed (26) is the one saving grace — time on the path is maximum. 
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Glacial Armor** | T2 | Periodically: damage reduction (35–65%) + speed ×1.5 for 3s. Cooldown 16s / 11s / 7s by tier. T4: invulnerable during burst |
+| **Frozen Throne** | T3 | At 20% HP: stops completely for 6s (invulnerable) — pulses petrify all towers within 160pt every 1s. Then surges at ×1.4 speed. T4: also triggers at 35% HP |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Frozen Throne is the most dangerous ability in the game — at T4 it triggers twice (35% and 20%), each time stopping all tower DPS for 6s while the boss is invulnerable. Poison DoT is the only damage that continues ticking. Have max-level Poison coverage so DoT damage carries the Frozen Throne windows.
+
+---
+
 ## Appears In
 
 - [[Level 3]] — Wave 25 (Final Boss)

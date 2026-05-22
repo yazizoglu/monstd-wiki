@@ -40,6 +40,21 @@ Players who relied on Lightning + Fire for the entire map must completely restru
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Hellfire Surge** | T2 | Periodically: 40–50% damage reduction + speed ×1.8–2.2 for 2s. Cooldown 18s / 12s / 8s by tier |
+| **Hellfire Trail** | T3 | Drops a burning terrain hazard every 5s (T4: 3s) — towers in the zone are briefly petrified |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Hellfire Trail at T3+ litters the path with terrain hazards — towers near the path centerline will repeatedly lose fire time. Arrow Tower is less affected than Frost or Poison (short petrify, high fire rate). At T4 the trail spawns every 3s; expect your kill zone to be disrupted almost continuously.
+
+---
+
 ## Appears In
 
 - [[Level 2]] — Wave 25 (Final Boss)

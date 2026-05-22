@@ -36,6 +36,22 @@ Frost Tower slowing is highly effective at medium speed. Poison DoT provides sus
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Web Spit** | T1 | Every 12s: disables nearby towers for 1.2s |
+| **Blood Frenzy** | T2 | At 65% HP: permanent speed ×1.4. T3+: also at 35%. T4: also at 15% |
+| **Crimson Brood** | T2 | At 50% HP: spawns 1 fast fragile goblin scout. T4: 2 goblins at 50%, 2 more at 20% |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Blood Frenzy permanently stacks — at T4 the Stalker can reach ×3× its base speed in the final stretch. Place Frost Towers at choke points near the base exit, not just at the entrance, to counter the final sprint.
+
+---
+
 ## Appears In
 
 - [[Level 1]] — Wave 20

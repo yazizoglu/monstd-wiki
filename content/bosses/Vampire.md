@@ -39,6 +39,22 @@ At 3000 HP with regeneration, missing the Poison counter can make this boss unki
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Blood Mist** | T2 | At 65% HP: 3s invulnerability. T3+: second at 35%. T4: third at 15% |
+| **Vampiric Drain** | T2 | Every 12s (T3: 9s, T4: 6s): halves the nearest tower's damage for 3s, heals 12% max HP |
+| **Elite Blood Frenzy** | T4 | Below 70% HP: permanent ×2 regeneration rate |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Vampiric Drain targets the nearest tower — leave a cheap Arrow Tower as the closest unit so the Drain lands on it rather than a max-level Fire or Poison Tower. Drain mitigation matters more than raw DPS at T3/T4 because of the fast 6–9s cooldown.
+
+---
+
 ## Appears In
 
 - [[Level 2]] — Wave 15

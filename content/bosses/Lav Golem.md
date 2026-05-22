@@ -37,6 +37,22 @@ The Lav Golem is the game's first hard resist check. Players who used fire upgra
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Lava Burst** | T1 | Every 10s (T4: 6s): erupts at current position — AoE damage burst |
+| **Magma Shell** | T2 | At 80% HP: 40% damage reduction for 5s. T3+: second shell at 50% |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Death Erupt** | T4 | On death: destroys all towers within 90pt (50% gold refunded) |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Magma Shell activates early — have burst damage ready to follow the 80% and 50% triggers. At T4, pull towers back from the center path before the kill shot if possible; the death explosion radius is substantial.
+
+---
+
 ## Appears In
 
 - [[Level 2]] — Wave 5 (first boss)

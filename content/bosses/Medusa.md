@@ -34,6 +34,20 @@ Medusa is the first boss on Map 1 where speed matters as much as HP. At 1400 HP 
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Serpent Rush** | T2 | Speed burst ×1.8 for 3s (T3: ×2.0, T4: ×2.5). Cooldown 20s / 14s / 10s by tier |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Frost Tower slows during Serpent Rush to reduce the burst distance gained — at T4 she can cover a dangerous amount of path in 3s without Frost slow. Position kill zones near the end of long path segments.
+
+---
+
 ## Appears In
 
 - [[Level 1]] — Wave 15

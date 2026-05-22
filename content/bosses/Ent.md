@@ -37,6 +37,22 @@ The Ent is introduced as a pure DPS check. It will not outrun towers — the cha
 
 ---
 
+## Boss Abilities
+
+Boss abilities scale with the map section (T1 = section 1, T2 = section 2, etc.).
+
+| Ability | Active From | Description |
+|---|---|---|
+| **Bark Shield** | T2 | At 75% HP: 40% damage reduction for 5s (T4: 35%) |
+| **Second Bark Shield** | T3 | At 40% HP: second shield triggers |
+| **Root Snare** | T3 | Drops a terrain hazard — towers in the area fire at 60% rate. Cooldown 18s (T4: 12s) |
+| **Enrage** | T3 | At 50% HP: speed ×1.4, becomes 10% more vulnerable |
+| **Elite Regen** | T4 | Slowly regenerates HP when below 70% |
+
+**Counter:** Burn through the Bark Shield with high-burst towers quickly — the shield has a fixed 5s duration, so burst damage is more efficient than sustained DPS here. Root Snare at T3+ forces re-siting slow towers away from the hazard zone.
+
+---
+
 ## Appears In
 
 - [[Level 1]] — Wave 5 (first boss)
