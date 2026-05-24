@@ -5,19 +5,19 @@ tags: [internal, balance]
 
 # Enemy Threat Scoring
 
-Gerçek kaynak kodu değerlerine dayalı tehdit puanlama sistemi. Tam model için bkz. [[internal/balance/Balance Model]].
+Threat scoring system based on actual source code values. Full model: [[internal/balance/Balance Model]].
 
 ---
 
-## Formül
+## Formula
 
 ```
 ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 ```
 
 - **speed / 50**: Baseline 50 pt/s. Goblin (72 pt/s) = 1.44×, Twin Dragon (30 pt/s) = 0.60×
-- **abilityMult**: flying=1.2, regenerating=1.2, diğer=1.0
-- **resistMult**: tek resist=1.3, çift resist=1.5, üçlü resist=1.6–1.8
+- **abilityMult**: flying=1.2, regenerating=1.2, other=1.0
+- **resistMult**: single resist=1.3, double resist=1.5, triple resist=1.6–1.8
 
 ---
 
@@ -32,7 +32,7 @@ ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 | [[Gnoll]] | 160 | 65 | 1.30 | 1.2 | 1.0 | **250** | regenerating |
 | [[Orc]] | 240 | 52 | 1.04 | 1.0 | 1.3 | **325** | armorPlated |
 
-> Threat 86 (Goblin) ile 325 (Orc) arasında 3.8× fark var. Orc gelen wave'de Lightning Tower olmaması kritik kayıp anlamına gelir.
+> The 3.8× gap between Goblin (86) and Orc (325) means that an Orc wave without a Lightning Tower present is a critical deficit.
 
 ---
 
@@ -72,22 +72,22 @@ ThreatScore = HP × (speed / 50) × abilityMult × resistMult
 
 ---
 
-## Kalibrasyon
+## Calibration Targets
 
-- Standard enemy hedef aralığı: **80–350**
-- Boss Wave 5 hedef aralığı: **350–1000**
-- Boss Wave 25 hedef aralığı: **3000–6000**
-- Vampire (Threat 5070) Map 2'de W15 boss — yüksek threat regenerating+iceImmune kombinasyonundan; Poison Tower olmadan bu boss savunulamaz.
-- Skeleton Warrior (Threat 3864) Map 3 W15 boss — Medusa (1456) ile kıyaslandığında 2.6× daha yüksek Threat; EHP analizi için bkz. [[internal/balance/Game_Balance_System]].
+- Standard enemies: **80–350**
+- Wave 5 boss: **350–1000**
+- Wave 25 boss: **3000–6000**
+- Vampire (Threat 5070) is the Map 2 W15 boss — high threat from the regenerating+iceImmune combo; without a Poison Tower this boss is nearly uncontainable.
+- Skeleton Warrior (Threat 3864) is the Map 3 W15 boss — 2.6× higher than Medusa (1456); see [[internal/balance/Game_Balance_System]] for EHP analysis.
 
 ---
 
-## Yeni Düşman Eklerken
+## Adding a New Enemy
 
-1. Formülle threat puanı hesapla
-2. Aynı map/wave aralığındaki düşmanlarla karşılaştır
-3. Threat çok yüksekse: HP veya speed azalt, ya da trait azalt
-4. Threat çok düşükse: grup sayısını artır veya stats yükselt
-5. İlk göründüğü wave'de playtest yap
+1. Calculate threat score with the formula
+2. Compare against enemies in the same map/wave tier
+3. If threat too high: reduce HP or speed, or remove a trait
+4. If threat too low: increase group count or raise stats
+5. Playtest at the wave where it first appears
 
-*Son güncelleme: v0.22.0. Map 3 Wave 15: Vampire → Skeleton Warrior. Tam formül ve power modeli: [[internal/balance/Balance Model]], tam çatı analizi: [[internal/balance/Game_Balance_System]].*
+*Last updated: v0.22.0. Map 3 Wave 15: Vampire → Skeleton Warrior. Full formula and power model: [[internal/balance/Balance Model]], full master analysis: [[internal/balance/Game_Balance_System]].*

@@ -5,29 +5,29 @@ tags: [internal, balance]
 
 # Tower Clearance Formula
 
-"Bu wave'i temizlemek için ne kadar kule gerekiyor?" sorusunun matematiksel cevabı.
+The mathematical answer to "how many towers does it take to clear this wave?"
 
 ---
 
-## Temel Formül
+## Core Formula
 
 ```
 TowersNeeded = (enemyHP × enemySpeed) / (2 × towerRange × effectiveDPS)
 ```
 
-**Nasıl okunur:**
-- `TN < 1.0` → tek kule bu düşmanı yalnız başına öldürebilir
-- `TN ≈ 1.0` → tek kule tam sınırda, yükseltme veya destek gerekiyor
-- `TN > 1.0` → kaç tane kule gerektiğini doğrudan gösterir
+**How to read it:**
+- `TN < 1.0` → a single tower can kill this enemy alone
+- `TN ≈ 1.0` → one tower is right at the limit — an upgrade or support is needed
+- `TN > 1.0` → directly shows how many towers are required
 
 **effectiveDPS** = baseDPS × elementalMult  
-Zırh piercing ve resist çarpanları tam hasar formülü için bkz. [[internal/balance/Game_Balance_System]].
+For armor piercing and resist multipliers see the full damage formula in [[internal/balance/Game_Balance_System]].
 
-### Türetme
+### Derivation
 
-Bir düşman, kule menzilinden **TimeInRange = 2 × range / speed** saniye geçirir.  
-Bu sürede alınan hasar: `effectiveDPS × TimeInRange`.  
-Düşmanı öldürmek için bu hasar ≥ HP olmalı:
+An enemy spends **TimeInRange = 2 × range / speed** seconds inside the tower's range.  
+Damage taken in that time: `effectiveDPS × TimeInRange`.  
+To kill the enemy, that damage must be ≥ HP:
 
 ```
 effectiveDPS × (2 × range / speed) ≥ HP
@@ -36,13 +36,13 @@ effectiveDPS × (2 × range / speed) ≥ HP
 
 ---
 
-## Harita Yolu Uzunlukları
+## Map Path Lengths
 
-Checkpoint'ler arasındaki Öklid mesafelerinin toplamı (Catmull-Rom spline ≈ +8% daha uzun).  
-Tüm değerler 80pt/tile referans boyutunda. Kule menzili ve düşman hızı da aynı pt birimiyle.
+Sum of Euclidean distances between checkpoints (Catmull-Rom spline ≈ +8% longer).  
+All values at 80pt/tile reference size. Tower range and enemy speed use the same pt unit.
 
-| Harita | Bölüm | Tiles | ~pt | Ada |
-|--------|-------|-------|-----|-----|
+| Map | Section | Tiles | ~pt | Island |
+|-----|---------|-------|-----|--------|
 | cw1 | The Hollow | 27.0 | 2160 | Cursed Wilds |
 | cw2 | The Writhing Path | 21.0 | 1680 | Cursed Wilds |
 | cw3 | The Thorned Maze | 21.0 | 1680 | Cursed Wilds |
@@ -55,21 +55,19 @@ Tüm değerler 80pt/tile referans boyutunda. Kule menzili ve düşman hızı da 
 | ft2 | Ice Crossing | 20.0 | 1600 | Frozen Tundra |
 | ft3 | The Frozen Labyrinth | 22.0 | 1760 | Frozen Tundra |
 | ft4 | The Blizzard Maw | 26.0 | 2080 | Frozen Tundra |
-| map2 | Volcanic Inferno (ana) | 13.1 | 1048 | — |
-| map3 | Frozen Tundra (ana) | 19.1 | 1528 | — |
 
-> **Kritik:** map2 (Volcanic Inferno) ana yolu cw1'in yarısı kadar kısa (13 tile vs 27 tile).  
-> Aynı düşman aynı hızda ama **yarı süre** kulelerin menzilinde kalıyor → ihtiyaç duyulan efektif DPS 2× artıyor.  
-> Bu, map2'nin mekanik düzeyindeki zorluğunun önemli bir bileşeni.
+> **Critical:** The main Volcanic Inferno path is roughly half the length of cw1 (13 tiles vs 27).  
+> The same enemy at the same speed spends **half as long** in any tower's range → effective DPS requirement doubles.  
+> This is a significant mechanical component of Map 2's difficulty.
 
 ---
 
-## TowersNeeded Matrisi (Lv1 base stats — v0.22.0)
+## TowersNeeded Matrix (Lv1 base stats — v0.22.0)
 
-### Sayısal Değerler
+### Numeric Values
 
-| Düşman | Arrow | Fire | Lightning | Poison | Frost |
-|--------|-------|------|-----------|--------|-------|
+| Enemy | Arrow | Fire | Lightning | Poison | Frost |
+|-------|-------|------|-----------|--------|-------|
 | Goblin | 0.56 | 0.46 | **0.34** | 0.55 | 0.61 |
 | Imp | 0.71 | 0.97 | 0.71 | 1.15 | 1.28 |
 | Troll | 1.78 | 0.96 | **0.40** | 1.14 | 1.26 |
@@ -77,12 +75,12 @@ Tüm değerler 80pt/tile referans boyutunda. Kule menzili ve düşman hızı da 
 | Gnoll | 1.34 | 1.11 | 0.81 | **0.66** | 1.46 |
 | Orc | 2.47 | 1.33 | **0.56** | 1.58 | 1.75 |
 
-**Yorum eşiği:** < 0.5 = Eziyor · 0.5–1.0 = Rahat · 1.0–1.5 = Zorlu · 1.5–2.5 = Yetersiz · > 2.5 = Etkisiz
+**Thresholds:** < 0.5 = Dominates · 0.5–1.0 = Comfortable · 1.0–1.5 = Challenging · 1.5–2.5 = Insufficient · > 2.5 = Ineffective
 
-### Simge Tablosu
+### Symbol Table
 
-| Düşman | Arrow | Fire | Lightning | Poison | Frost |
-|--------|-------|------|-----------|--------|-------|
+| Enemy | Arrow | Fire | Lightning | Poison | Frost |
+|-------|-------|------|-----------|--------|-------|
 | Goblin | ✓ | ✓✓ | ✓✓ | ✓ | ✓ |
 | Imp | ✓ | ✓ | ✓ | ⚠ | ⚠ |
 | Troll | ✗ | ✓ | ✓✓ | ⚠ | ⚠ |
@@ -90,23 +88,23 @@ Tüm değerler 80pt/tile referans boyutunda. Kule menzili ve düşman hızı da 
 | Gnoll | ⚠ | ⚠ | ✓ | ✓ | ⚠ |
 | Orc | ✗ | ⚠ | ✓ | ✗ | ✗ |
 
-`✓✓` Eziyor (<0.5) · `✓` Rahat (0.5–1.0) · `⚠` Zorlu (1.0–1.5) · `✗` Yetersiz (1.5–2.5) · `✗✗` Etkisiz (>2.5)
+`✓✓` Dominates (<0.5) · `✓` Comfortable (0.5–1.0) · `⚠` Challenging (1.0–1.5) · `✗` Insufficient (1.5–2.5) · `✗✗` Ineffective (>2.5)
 
-### Okuma Örnekleri
+### Reading Examples
 
-- **Orc vs Arrow (TN=2.47):** Bir Arrow Lv1, bir Orc'u yalnız öldüremiyor. 2–3 Arrow gerekiyor veya Lightning yeterli.
-- **Plant vs Poison (TN=2.69):** Poison Tower, Plant'a karşı pratik olarak işe yaramıyor. Arrow veya Fire kullan.
-- **Troll vs Lightning (TN=0.40):** Tek Lightning Tower bir Troll'ü menzilde iken iki kez öldürebilir — counter.
-- **Gnoll vs Poison (TN=0.66):** Poison, regen'ı geçersiz kılar; bir tower tek başına yeterli.
+- **Orc vs Arrow (TN=2.47):** A Lv1 Arrow Tower can't kill an Orc alone. 2–3 Arrows needed, or switch to Lightning.
+- **Plant vs Poison (TN=2.69):** Poison Tower is practically useless against Plants. Use Arrow or Fire.
+- **Troll vs Lightning (TN=0.40):** A single Lightning Tower can kill a Troll twice over while it's in range — the hard counter.
+- **Gnoll vs Poison (TN=0.66):** Poison negates regen; one tower is enough solo.
 
 ---
 
-## Menzil İçi Kalma Süresi (TimeInRange)
+## Time in Range (TimeInRange)
 
-`TimeInRange = 2 × range / speed` — düşmanın kule menzilinden geçtiği süre.
+`TimeInRange = 2 × range / speed` — time the enemy spends inside a tower's range.
 
-| Düşman | Hız | Arrow (r=120) | Fire (r=110) | Lightning (r=160) | Poison (r=100) | Frost (r=108) |
-|--------|-----|--------------|-------------|------------------|---------------|--------------|
+| Enemy | Speed | Arrow (r=120) | Fire (r=110) | Lightning (r=160) | Poison (r=100) | Frost (r=108) |
+|-------|-------|--------------|-------------|------------------|---------------|--------------|
 | Goblin | 72 | 3.3s | 3.1s | 4.4s | 2.8s | 3.0s |
 | Imp | 70 | 3.4s | 3.1s | 4.6s | 2.9s | 3.1s |
 | Troll | 45 | 5.3s | 4.9s | 7.1s | 4.4s | 4.8s |
@@ -114,95 +112,95 @@ Tüm değerler 80pt/tile referans boyutunda. Kule menzili ve düşman hızı da 
 | Gnoll | 65 | 3.7s | 3.4s | 4.9s | 3.1s | 3.3s |
 | Orc | 52 | 4.6s | 4.2s | 6.2s | 3.8s | 4.2s |
 
-> Lightning'in yüksek menzili (160pt) en uzun TimeInRange'i sağlıyor — bu yüzden TN sayıları daha düşük.  
-> Hızlı düşmanlar (Goblin, Gnoll) tüm kulelerde kısa kalıyor → yükseltme önceliği veya çok sayı gerekiyor.
+> Lightning's high range (160pt) gives the longest TimeInRange — which is why its TN numbers are lower.  
+> Fast enemies (Goblin, Gnoll) have short dwell time in all towers → upgrades or higher count required.
 
 ---
 
-## Wave Temizleme Gereksinimleri (cw1, Normal)
+## Wave Clearance Requirements (cw1, Normal)
 
-Bir wave'deki tüm düşmanlar için toplam RequiredDPS:
+Total RequiredDPS for all enemies in a wave:
 
 ```
 WaveRequiredDPS = Σ [ count_i × (HP_i × speed_i) / (2 × avgRange) ]
 ```
 
-`avgRange = 120pt` referans alınmıştır (Arrow/Fire/Magic ortalaması).
+`avgRange = 120pt` reference (Arrow/Fire/Frost average).
 
-| Wave | Toplam RequiredDPS | Eş değer Lv1 kule | Elde edilebilir Tower DPS |
-|------|-------------------|-------------------|--------------------------|
-| W1 | 72 | 2.1× | ~65 (1 Arrow + başlangıç) |
+| Wave | Total RequiredDPS | Equiv. Lv1 towers | Achievable Tower DPS |
+|------|-------------------|-------------------|----------------------|
+| W1 | 72 | 2.1× | ~65 (1 Arrow + start) |
 | W2 | 108 | 3.1× | ~100 (2 Arrow) |
-| W3 | 116 | 3.3× | ~130 (2-3 kule) |
-| W4 | 129 | 3.7× | ~160 (3 kule) |
-| W8 | 393 | 11× | ~300–400 (5-6 kule mix) |
-| W10 | 459 | 13× | ~400–600 (upgrade yoğun) |
-| W15 | 599 | 17× | ~700–1000 (Lv3-4 kuleler) |
+| W3 | 116 | 3.3× | ~130 (2–3 towers) |
+| W4 | 129 | 3.7× | ~160 (3 towers) |
+| W8 | 393 | 11× | ~300–400 (5–6 tower mix) |
+| W10 | 459 | 13× | ~400–600 (upgrade-heavy) |
+| W15 | 599 | 17× | ~700–1000 (Lv3–4 towers) |
 
-> W8'den itibaren gereksinim ciddi sıçrama yapıyor (W4→W8: 3×). Bu, W5-W7 arası hızlı upgrade dönemine işaret ediyor.
+> From W8 onward, requirements jump sharply (W4→W8: 3×). This signals a critical upgrade window during waves 5–7.
 
-### Boss Tek Kule Gereksinimleri (cw1, avgRange=120)
+### Boss Solo Requirements (cw1, avgRange=120)
 
-Boss'u yalnız öldürmek için gereken minimum DPS:
+Minimum DPS needed to kill a boss alone:
 
-| Boss | Wave | HP | Hız | RequiredDPS | Eş değer Lv1 kule |
-|------|------|----|-----|-------------|-------------------|
+| Boss | Wave | HP | Speed | RequiredDPS | Equiv. Lv1 towers |
+|------|------|----|-------|-------------|-------------------|
 | Ent | 5 | 480 | 28 | 56 | 1.6× |
 | Golem | 10 | 900 | 38 | 143 | 4.1× |
 | Medusa | 15 | 1400 | 52 | 303 | 8.7× |
 | Crimson Stalker | 20 | 2400 | 48 | 480 | 13.7× |
 | Twin Dragon | 25 | 3800 | 30 | 475 | 13.6× |
 
-> **İlginç:** Twin Dragon (W25) ve Crimson Stalker (W20) benzer RequiredDPS'e sahip çünkü Twin Dragon yavaş (30 hız) ama çok HP'li. Slowing etkisi Twin Dragon'ı daha da tehlikeli kılar — yavaş düşman kule menzilinde daha uzun kalır, ama hareket yavaşladığında tüm DPS'ini çekebilirsiniz.
+> **Interesting:** Twin Dragon (W25) and Crimson Stalker (W20) have nearly the same RequiredDPS because Twin Dragon is slow (speed 30) but has massive HP. A slow tower stacks well against Twin Dragon — the enemy stays in range longer, giving full DPS exposure.
 
 ---
 
-## Düşman Sayısı × TowersNeeded = Toplam Kule İhtiyacı
+## Enemy Count × TowersNeeded = Total Tower Requirement
 
-Wave'deki tüm düşmanlar için basit süzgeç:
+Simple filter for all enemies in a wave:
 
 ```
 TotalTowersNeeded (wave) = Σ [ count_i × TN(tower, enemy_i) ]
 ```
 
-Örnek — W8 kompozisyonu (4 Troll + 3 Orc + 2 Gnoll), Lightning Tower:
+Example — W8 composition (4 Troll + 3 Orc + 2 Gnoll), Lightning Tower:
 
-| Düşman | Count | TN | Toplam |
-|--------|-------|----|--------|
+| Enemy | Count | TN | Total |
+|-------|-------|----|-------|
 | Troll | 4 | 0.40 | 1.6 |
 | Orc | 3 | 0.56 | 1.7 |
 | Gnoll | 2 | 0.81 | 1.6 |
-| **Toplam** | | | **4.9 Lightning** |
+| **Total** | | | **4.9 Lightning** |
 
-→ W8'de ~5 Lightning Tower gerekiyor (tek tower türü kullanılsaydı).  
-Mix kurulumda (Arrow + Lightning + Fire) bu sayı daha düşüne iner.
-
----
-
-## Kısıtlamalar ve Notlar
-
-| Konu | Detay |
-|------|-------|
-| AoE | Fire Tower AoE'si birden fazla hedefe hasar verir; bu formül tek hedef varsayar. Fire için gerçek TN daha düşük olabilir. |
-| Katman örtüşmesi | Birden fazla kule aynı düşmana ateş edebilir; bu formül tek kule / tek düşman senaryosudur. |
-| Spline uzunluğu | Catmull-Rom spline ≈ +8% checkpoint mesafesinden uzun; TimeOnPath pratikte ~8% daha fazla. |
-| Ekran boyutu | tileW, ekran genişliğine göre skalar; 80pt/tile iPad referansıdır. iPhone'da pt daha küçük → oranlı olarak değişir. |
-| Lv1 referansı | Bu tablo Lv1 base stats kullanır. Lv5 DPS değerleri için bkz. [[internal/balance/Balance Model]]. |
-| Chain/Split | Lightning chain ve Arrow PathB çoklu hedef özellikleri bu formüle dahil değil; çarpan olarak eklenebilir. |
+→ W8 would need ~5 Lightning Towers if using only that type.  
+In a mixed build (Arrow + Lightning + Fire) the count drops significantly.
 
 ---
 
-## Kule Seçim Rehberi (Özet)
+## Limitations and Notes
 
-| Gelen düşman ağırlıklıysa... | Öncelikli kule |
-|-----------------------------|----------------|
-| Goblin, Imp (hızlı, hafif) | Arrow veya Lightning |
-| Troll, Orc (zırhlı) | **Lightning** (TN 0.40-0.56) |
-| Gnoll (regen) | **Poison** (regen counter) |
+| Topic | Detail |
+|-------|--------|
+| AoE | Fire Tower AoE hits multiple targets; this formula assumes single-target. Actual TN for Fire is lower. |
+| Overlapping coverage | Multiple towers can fire at the same enemy; this formula models one tower vs one enemy. |
+| Spline length | Catmull-Rom spline ≈ +8% longer than checkpoint distance; TimeOnPath is ~8% higher in practice. |
+| Screen scale | tileW scales with screen width; 80pt/tile is an iPad reference. Proportionally smaller on iPhone. |
+| Lv1 reference | This table uses Lv1 base stats. For Lv5 DPS values see [[internal/balance/Balance Model]]. |
+| Chain/Split | Lightning chain and Arrow PathB multi-target mechanics are not modelled here; apply as a multiplier. |
+
+---
+
+## Tower Selection Quick Reference
+
+| If incoming enemies are mostly… | Priority tower |
+|----------------------------------|----------------|
+| Goblin, Imp (fast, light) | Arrow or Lightning |
+| Troll, Orc (armored) | **Lightning** (TN 0.40–0.56) |
+| Gnoll (regenerating) | **Poison** (regen counter) |
 | Plant (poisonResist) | Arrow, Fire, Lightning |
-| Karma dalga (Orc + Gnoll) | Lightning + Poison ikilisi |
-| Çok sayıda düşman (swarm) | Fire (AoE) veya Arrow PathB |
+| Mixed wave (Orc + Gnoll) | Lightning + Poison pair |
+| Large swarm | Fire (AoE) or Arrow Path B |
 
 ---
 
-*Son güncelleme: v0.22.0. Formüller ve hesaplamalar `MapNode.swift` checkpoint'lerinden ve `TowerNode.swift` + `EnemyNode.swift` base statlarından türetilmiştir. Elemental matrisi için bkz. [[internal/balance/Game_Balance_System]].*
+*Last updated: v0.22.0. Formulas and values derived from `MapNode.swift` checkpoints and `TowerNode.swift` + `EnemyNode.swift` base stats. Elemental matrix: [[internal/balance/Game_Balance_System]].*

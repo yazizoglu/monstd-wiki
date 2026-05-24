@@ -79,7 +79,7 @@ Tapping a boss enemy now opens an expanded inspect panel alongside the existing 
 
 ### Free Skins
 
-Common-tier skins with a build cost of 0 gold (Jade, Amethyst, Obsidian, Copper, Toxic) are now treated as automatically owned for all players. The "ÜCRETSİZ / Free" label has been removed; these skins now show the standard Equip button directly.
+Common-tier skins with a build cost of 0 gold (Jade, Amethyst, Obsidian, Copper, Toxic) are now treated as automatically owned for all players. The "Free" label has been removed; these skins now show the standard Equip button directly.
 
 ---
 

@@ -43,7 +43,7 @@ The armored mid-wave enemy has been renamed from **Knight** to **Orc** across th
 
 - In-game display name: Knight → **Orc**
 - All announcement text, achievement descriptions, and inspect panel updated
-- Achievement: "Şövalye Avcısı" → **"Ork Avcısı"** (Defeat 100 Orcs)
+- Achievement: "Şövalye Avcısı" → **"Orc Hunter"** (Defeat 100 Orcs)
 - Sprite atlas and frame assets renamed accordingly
 
 The **[[Bosses/Frozen Knight|Frozen Knight]]** boss is a separate entity and retains its name.
