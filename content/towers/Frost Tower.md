@@ -73,8 +73,8 @@ The Frost Tower fires ice projectiles that slow all enemies hit. Its damage outp
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range |
 |---|---|---|---|---|
-| 1 — Base | 125g (build) | 30 | 1.1/s | 108 |
-| 2 | 187g | 45 | 1.3/s | 117 |
+| 1 — Base | 130g (build) | 30 | 1.1/s | 108 |
+| 2 | 104g | 45 | 1.3/s | 117 |
 
 ---
 
@@ -85,9 +85,9 @@ Pushes the slow effect to its maximum. Enemies hit are slowed to **35% of their 
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 312g | 42 | 1.2/s | 115 | ×0.35 slow; 15% freeze (0.7s) |
-| 4 | 475g | 50 | 1.3/s | 120 | — |
-| 5 | 687g | 68 | 1.4/s | 130 | — |
+| 3 | 169g | 42 | 1.2/s | 115 | ×0.35 slow; 15% freeze (0.7s) |
+| 4 | 260g | 50 | 1.3/s | 120 | — |
+| 5 | 364g | 68 | 1.4/s | 130 | — |
 
 ---
 
@@ -98,8 +98,8 @@ The damage type converts from Frost to **Arcane**. Arcane damage bypasses every 
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 312g | 55 | 1.2/s | 115 | Arcane damage — bypasses all resistances |
-| 4 | 475g | 72 | 1.3/s | 120 | — |
-| 5 | 687g | 70 | 1.4/s | 130 | — |
+| 3 | 169g | 55 | 1.2/s | 115 | Arcane damage — bypasses all resistances |
+| 4 | 260g | 72 | 1.3/s | 120 | — |
+| 5 | 364g | 70 | 1.4/s | 130 | — |
 
 **Path A vs Path B:** Choose A on long paths where the extended slow multiplies your other towers' output. Choose B on Map 3 (Frozen Tundra) where Frost-immune bosses make Path A's damage irrelevant — Arcane still slows and deals full damage regardless.

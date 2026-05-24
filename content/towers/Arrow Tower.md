@@ -76,7 +76,7 @@ Towers reach **Level 2** with a single upgrade. At **Level 2**, choosing the nex
 | Level | Upgrade Cost | Damage | Fire Rate | Range |
 |---|---|---|---|---|
 | 1 — Base | 60g (build) | 18 | 1.8/s | 120 |
-| 2 | 72g | 27 | 2.1/s | 130 |
+| 2 | 48g | 27 | 2.1/s | 130 |
 
 ---
 
@@ -87,9 +87,9 @@ Transforms the Arrow Tower into a precision boss killer. Gains 40% armor pierce 
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 120g | 58 | 2.1/s | 140 | 40% armor pierce |
-| 4 | 180g | 82 | 2.3/s | 155 | — |
-| 5 | 252g | 95 | 2.5/s | 170 | — |
+| 3 | 84g | 58 | 2.1/s | 140 | 40% armor pierce |
+| 4 | 132g | 82 | 2.3/s | 155 | — |
+| 5 | 180g | 95 | 2.5/s | 170 | — |
 
 ---
 
@@ -100,8 +100,8 @@ Trades single-target efficiency for simultaneous multi-fire. Each attack hits 4 
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 120g | 40 | 2.8/s | 130 | 4 simultaneous targets |
-| 4 | 180g | 48 | 3.2/s | 135 | — |
-| 5 | 252g | 55 | 3.5/s | 140 | — |
+| 3 | 84g | 40 | 2.8/s | 130 | 4 simultaneous targets |
+| 4 | 132g | 48 | 3.2/s | 135 | — |
+| 5 | 180g | 34 | 3.5/s | 140 | — |
 
 **Path A vs Path B:** Choose A when your build already handles swarms (Fire Tower present) and you need armor penetration. Choose B when flying or goblin-dense waves are the main threat and you need area presence.

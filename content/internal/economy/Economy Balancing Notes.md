@@ -21,15 +21,25 @@ Gold income, tower costs, and upgrade pricing principles.
 
 ---
 
-## Tower Costs (Design Target)
+## Starting Resources (by Difficulty)
 
-| Tower | Base Cost | Target Upgrade Cost |
+| Difficulty | Starting Gold | Starting Lives |
 |---|---|---|
-| [[Arrow Tower]] | 60g | ~40–80g per tier |
-| [[Fire Tower]] | 90g | ~60–120g per tier |
-| [[Frost Tower]] | 80g | ~50–100g per tier |
-| [[Lightning Tower]] | 120g | ~80–150g per tier |
-| [[Poison Tower]] | 100g | ~70–130g per tier |
+| Easy | 130g | 30 |
+| Normal | 115g | 20 |
+| Hard | 95g | 15 |
+
+---
+
+## Tower Costs
+
+| Tower | Build Cost | L2 Upgrade | L3 Upgrade | L4 Upgrade | L5 Upgrade |
+|---|---|---|---|---|---|
+| [[Arrow Tower]] | 60g | 48g | 84g | 132g | 180g |
+| [[Fire Tower]] | 165g | 132g | 214g | 330g | 462g |
+| [[Frost Tower]] | 130g | 104g | 169g | 260g | 364g |
+| [[Lightning Tower]] | 220g | 176g | 286g | 440g | 616g |
+| [[Poison Tower]] | 100g | 90g | 150g | 250g | 350g |
 
 ---
 

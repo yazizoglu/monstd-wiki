@@ -13,6 +13,7 @@ All version history and balance changes for MonsTD.
 
 | Version | Date | Summary |
 |---|---|---|
+| [[Patch 0.24.0]] | 2026-05 | Economy Rebalance & Boss Inspect Panel |
 | [[Patch 0.23.0]] | 2026-05 | Endless Mode, Rune Pip Arc & Daily Top Builds |
 | [[Patch 0.22.0]] | 2026-05 | Skeleton Warrior, Upgrade Preview & Tutorial Overhaul |
 | [[Patch 0.21.0]] | 2026-05 | Lightning Nerf & Knight → Orc Rename |

@@ -74,8 +74,8 @@ The Lightning Tower fires bolts that chain between nearby enemies, hitting multi
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range |
 |---|---|---|---|---|
-| 1 — Base | 210g (build) | 40 | 1.0/s | 160 |
-| 2 | 315g | 60 | 1.2/s | 173 |
+| 1 — Base | 220g (build) | 40 | 1.0/s | 160 |
+| 2 | 176g | 60 | 1.15/s | 173 |
 
 ---
 
@@ -86,21 +86,21 @@ Extends the chain to **up to 5 additional targets** (4 bounces beyond the primar
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 525g | 58 | 1.0/s | 170 | Chain bounces: 4 (hits up to 5 enemies) |
-| 4 | 798g | 70 | 1.05/s | 180 | — |
-| 5 | 1155g | 82 | 1.1/s | 190 | — |
+| 3 | 286g | 58 | 1.0/s | 170 | Chain bounces: 4 (hits up to 5 enemies) |
+| 4 | 440g | 70 | 1.05/s | 180 | — |
+| 5 | 616g | 82 | 1.0/s | 190 | — |
 
 ---
 
 ### Path B — Voltaic Pylon
-*Single target · Executioner · 3× damage*
+*Single target · Executioner · 2.5× damage*
 
-Abandons the chain mechanic entirely (1 bounce only) in exchange for **triple damage** against the primary target. Against a single armored boss with the existing +75% armor bonus, the combined multiplier is devastating. The Executioner path is purpose-built for boss waves — the highest single-target burst in the game.
+Abandons the chain mechanic entirely (1 bounce only) in exchange for **2.5× damage** against targets below 25% HP. Against a single armored boss with the existing armor bypass bonus, the combined multiplier is devastating. The Executioner path is purpose-built for boss waves — the highest single-target burst in the game.
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 525g | 68 | 0.95/s | 165 | 3× damage; chain disabled (1 bounce) |
-| 4 | 798g | 86 | 1.0/s | 175 | — |
-| 5 | 1155g | 108 | 1.05/s | 185 | — |
+| 3 | 286g | 68 | 0.95/s | 165 | 2.5× vs targets below 25% HP |
+| 4 | 440g | 86 | 1.0/s | 175 | — |
+| 5 | 616g | 108 | 1.05/s | 185 | — |
 
 **Path A vs Path B:** Choose A on mixed-wave maps where groups of armored enemies appear together. Choose B when a single armored boss is the primary threat — the 3× multiplier stacked with the armor bonus makes it the strongest boss-killing tool in the game.

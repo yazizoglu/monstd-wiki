@@ -74,8 +74,8 @@ The Poison Tower launches toxin projectiles that apply a damage-over-time (DoT) 
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range |
 |---|---|---|---|---|
-| 1 — Base | 95g (build) | 30 | 1.1/s | 100 |
-| 2 | 133g | 45 | 1.3/s | 108 |
+| 1 — Base | 100g (build) | 36 | 1.1/s | 100 |
+| 2 | 90g | 54 | 1.3/s | 108 |
 
 ---
 
@@ -86,9 +86,9 @@ On hit, the Plague Hive spreads its DoT to all nearby enemies in a large area �
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 218g | 28 | 1.3/s | 110 | AoE spread; poisoned enemies −15% dmg |
-| 4 | 332g | 34 | 1.4/s | 115 | — |
-| 5 | 475g | 40 | 1.5/s | 120 | — |
+| 3 | 150g | 28 | 1.3/s | 110 | AoE spread; poisoned enemies −15% dmg |
+| 4 | 250g | 34 | 1.4/s | 115 | — |
+| 5 | 350g | 40 | 1.5/s | 120 | — |
 
 ---
 
@@ -99,8 +99,8 @@ The DoT type converts to **Arcane**, bypassing all poison resistance and every o
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 218g | 35 | 1.2/s | 105 | Arcane DoT — bypasses all resistances |
-| 4 | 332g | 45 | 1.3/s | 110 | — |
-| 5 | 475g | 62 | 1.4/s | 115 | — |
+| 3 | 150g | 35 | 1.2/s | 105 | Arcane DoT — bypasses all resistances |
+| 4 | 250g | 45 | 1.3/s | 110 | — |
+| 5 | 350g | 62 | 1.4/s | 115 | — |
 
 **Path A vs Path B:** Choose A when you want area control and a global damage debuff across the wave — strong on maps with many regenerating enemies (Gnolls). Choose B when facing poison-resistant bosses (Ent, Golem, Rat King) — the only path that makes Poison Tower viable against them.

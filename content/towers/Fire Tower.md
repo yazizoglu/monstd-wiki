@@ -77,8 +77,8 @@ The Fire Tower launches explosive shells that deal area-of-effect [[Fire]] damag
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range |
 |---|---|---|---|---|
-| 1 — Base | 165g (build) | 50 | 0.7/s | 110 |
-| 2 | 247g | 75 | 0.8/s | 119 |
+| 1 — Base | 165g (build) | 50 | 0.85/s | 110 |
+| 2 | 132g | 75 | 0.98/s | 119 |
 
 ---
 
@@ -89,9 +89,9 @@ Doubles down on area denial. Enhanced ground fire lingers longer after each shel
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 412g | 88 | 0.8/s | 115 | Enhanced ground fire, Burn DoT |
-| 4 | 627g | 110 | 0.85/s | 120 | — |
-| 5 | 907g | 135 | 0.9/s | 125 | — |
+| 3 | 214g | 88 | 0.8/s | 115 | Enhanced ground fire, Burn DoT |
+| 4 | 330g | 110 | 0.85/s | 120 | — |
+| 5 | 462g | 135 | 0.9/s | 125 | — |
 
 ---
 
@@ -102,9 +102,9 @@ Trades splash frequency for raw single-shot stopping power. Each shell deals a b
 
 | Level | Upgrade Cost | Damage | Fire Rate | Range | Special |
 |---|---|---|---|---|---|
-| 3 | 412g | 95 | 0.65/s | 130 | Physical dmg type; +8% max-HP hit |
-| 4 | 627g | 130 | 0.7/s | 145 | — |
-| 5 | 907g | 150 | 0.75/s | 160 | — |
+| 3 | 214g | 95 | 0.65/s | 130 | Physical dmg type; +8% max-HP hit |
+| 4 | 330g | 130 | 0.7/s | 145 | — |
+| 5 | 462g | 150 | 0.75/s | 160 | — |
 
 > **Note:** Siege Mortar shells deal Physical damage, not Fire. The +65% Physical bonus vs flying applies, but Fire vs frost-immune bonus (+85%) does not.
 
