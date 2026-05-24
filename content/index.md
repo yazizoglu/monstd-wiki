@@ -75,8 +75,15 @@ Infinite-wave survival on any of the three maps. Unlocked after clearing the ful
 
 ---
 
+### Daily Challenge
+A new map and modifier pair every day — one restriction, one bonus, one attempt. Global leaderboard.
+
+→ [[guides/Daily Challenge|Daily Challenge]]
+
+---
+
 ### Patch Notes
-[[Patch 0.23.0]] — Endless Mode, Rune Pip Arc, Daily Top Builds
+[[Patch 0.24.0]] — Economy Rebalance & Boss Inspect Panel
 
 → [[patch-notes/index|All Patch Notes]]
 

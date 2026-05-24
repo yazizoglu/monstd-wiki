@@ -15,6 +15,7 @@ Strategy guides and reference material for MonsTD players.
 |---|---|
 | [[Beginner Guide]] | Core mechanics, first build tips, and common mistakes |
 | [[Damage Types Guide]] | Full resistance tables for all enemies and bosses |
+| [[Daily Challenge]] | Daily maps, modifiers, score formula, and leaderboard |
 
 ---
 
@@ -24,6 +25,7 @@ Strategy guides and reference material for MonsTD players.
 - **Stuck on a boss?** See [[bosses/index|Boss Roster]] for resistances and counters
 - **Building wrong towers?** Read [[Damage Types Guide]] for the matchup system
 - **Endless Mode?** See [[Endless Mode]] for scaling, boss rotation, and map composition
+- **Daily Challenge?** See [[Daily Challenge]] for modifiers, score formula, and leaderboard tips
 
 ---
 
